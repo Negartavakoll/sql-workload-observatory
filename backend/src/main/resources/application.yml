@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: db-workload-analyzer-backend
+  mvc:
+    async:
+      request-timeout: 0
+
+db-workload:
+  experiments:
+    # Parent of experiment_<run_id>/ and latest.json.
+    directory: ${DB_WORKLOAD_EXPERIMENTS_DIR:../python-project/results}
+    # Active runs are not yet under results/; Python publishes them to this sibling.
+    staging-directory: ${DB_WORKLOAD_STAGING_DIR:../python-project/.staging}
+    live-poll-interval: 500ms
+    live-timeout: 30m
+    live-max-connections: 16
+  rndb:
+    enabled: ${DB_WORKLOAD_RNDB_ENABLED:false}
+    host: ${BPC_SQL_SERVER:localhost}
+    database: ${BPC_SQL_DATABASE:RNDB}
+    auth-mode: ${BPC_SQL_AUTH_MODE:sql}
+    username: ${BPC_SQL_USERNAME:}
+    password: ${BPC_SQL_PASSWORD:}
+    encrypt: ${BPC_SQL_ENCRYPT:false}
+    trust-server-certificate: ${BPC_SQL_TRUST_SERVER_CERTIFICATE:true}
+    login-timeout-seconds: ${BPC_SQL_CONNECT_TIMEOUT_SECONDS:10}
+    query-timeout-seconds: ${BPC_SQL_QUERY_TIMEOUT_SECONDS:60}

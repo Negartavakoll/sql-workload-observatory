@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+.swc-cache/
+
+# Tests
+coverage/
+.vitest/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# Local agent/tooling scratch and cache dumps
+.apply.cjs
+.cache-*.mjs
+cache-*.json
+.patch.txt

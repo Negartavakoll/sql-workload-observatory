@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+
+# Secrets: a real .env must never be committed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+
+# Generated experiment outputs (historical results stay on disk, not in git)
+results/
+.staging/
+scratch/
+*.log
+*.bak
+*.orig
+*.rej
+
+# Database backups, dumps, and private datasets
+*.mdf
+*.ldf
+*.ndf
+*.trx
+*.trn
+*.dump
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.jsonl
+*.parquet
+
+# Editors / OS
+.vscode/
+.idea/
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
